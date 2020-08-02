@@ -233,7 +233,7 @@ testrewardid3:
         - "effect give %player% minecraft:absorption 20 5"
 ```
 ### Description
-A more advanced reward setup that will given after 10 minutes of playtime, then after 30 minutes, then after 60 minutes and repeat afterwards.  
+A more advanced reward setup that will be given after 10 minutes of playtime, then after 30 minutes, then after 60 minutes and repeat afterwards.  
 This reward will be displayed as an enderchest in the rewards GUI and have the name "&6Test &eReward 3". The description of this item will be "This will go on the first line.", "This will go on the second line.", "This will go on the third line.".  
 AFK time won't be counted towards this reward so players won't be able to AFK to get this reward.  
 The reward will also be given for all playtime gained by this player upon next join.  
