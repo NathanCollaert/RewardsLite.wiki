@@ -64,7 +64,7 @@ The lore that the reward display item will have in the rewards GUI.
 PlaytimeNeeded: 60
 ```
 * **Description**  
-The time a player has to play on your server for in order to be eligble for this reward.
+The time in minutes a player has to play on your server in order to be eligble for this reward.
 * **Options**  
 Times are configured in minutes and have a minimum amount of 1.  
 There are 2 possible ways of configuring the playtime option:
