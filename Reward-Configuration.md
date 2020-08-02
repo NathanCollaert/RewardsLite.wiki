@@ -4,7 +4,7 @@ Mastering the rewards might overwhelm you at first but once you understand the b
 We'll help you through this process by explaining each reward configuration and giving you a few examples.
 
 **Table of Contents**  
-[rewards.yml](#Rewards.yml)  
+[rewards.yml](#Rewards\.yml)  
 [configuration options](#configuration-options)  
 [examples](#examples)
 # Rewards.yml
