@@ -237,7 +237,7 @@ A more advanced reward setup that will be given after 10 minutes of playtime, th
 This reward will be displayed as an enderchest in the rewards GUI and have the name "&6Test &eReward 3". The description of this item will be "This will go on the first line.", "This will go on the second line.", "This will go on the third line.".  
 AFK time won't be counted towards this reward so players won't be able to AFK to get this reward.  
 The reward will also be given for all playtime gained by this player upon next join.  
-The player will need 2 open slots to claim this reward, otherwise the reward will go in pending state.  
+The player will need 2 open inventory slots to claim this reward, otherwise the reward will go in pending state.  
 Playtime received in the nether or the end won't count towards this reward.  
 Only players with the permission `liteplaytimerewards.reward.testrewardid3` will be able to work towards this reward and claim it.  
 The notification and broadcast notification will be displayed to the player through a bossbar.  
