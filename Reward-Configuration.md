@@ -81,7 +81,7 @@ CountAfkTime: false
 ```
 * **Description**  
 Should AFK time be counted towards the PlaytimeNeeded of this reward?  
-**This option required EssentialsX to be installed on your server.**
+**This option requires EssentialsX to be installed on your server.**
 * **Default Value**  
 true
 ***
