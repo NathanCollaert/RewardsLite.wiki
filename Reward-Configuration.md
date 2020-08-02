@@ -140,8 +140,43 @@ NotificationType: "bossbar"
 * **Description**  
 The notifications and broadcast notifications will be displayed to the player by this media.
 * **Options**  
- * **Bossbar:** A bossbar will appear at the top of the screen.
- * **Actionbar:** An action bar will appear on top of the health/food/hotbar section.
- * **Chat:** A chat message will appear in the chatbox.
+  * **Bossbar:** A bossbar will appear at the top of the screen.
+  * **Actionbar:** An action bar will appear on top of the health/food/hotbar section.
+  * **Chat:** A chat message will appear in the chatbox.
 * **Default Value**  
 Bossbar
+***
+### **Notification** (optional)
+```YAML
+Notification: "You have received the Test Reward! Congratulations!"
+```
+* **Description**  
+The message that will be send to the player upon claiming the reward.
+* **Placeholders**  
+  * `%player%`: The player name.
+* **Default Value**  
+*No notification*
+***
+### **BroadcastNotification** (optional)
+```YAML
+BroadcastNotification: "%player% has been awarded with the test reward!"
+```
+* **Description**  
+The message that will be broadcasted to all players upon claiming the reward.
+* **Placeholders**  
+  * `%player%`: The player name.
+* **Default Value**  
+*No broadcast notification*
+***
+### **Commands** (optional)
+```YAML
+Commands:
+    - "give %player% dirt 1"
+    - "give %player% grass_block 1"
+```
+* **Description**  
+The commands which will be executed through the console upon claiming this reward.
+* **Placeholders**  
+  * `%player%`: The player name.
+* **Default Value**  
+*No commands*
