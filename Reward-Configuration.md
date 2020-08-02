@@ -5,7 +5,7 @@ We'll help you through this process by explaining each reward configuration and 
 
 **Table of Contents**  
 [rewards.yml](#Rewards.yml)  
-[configuration options](#configuration_options)  
+[configuration options](#configuration-options)  
 [examples](#examples)
 # Rewards.yml
 Rewards.yml is the file which will contain all your rewards. This file was added to the plugin since version 2.4.0. Earlier versions had to configure their rewards in the config.yml. If any rewards are still present in this file they will be automatically added to the rewards.yml file.  
