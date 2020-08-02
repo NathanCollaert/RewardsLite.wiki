@@ -1,4 +1,4 @@
-```
+```YAML
 #Reward names should be unique.
 TestReward:
     #This name will be displayed for the reward in the rewards GUI.
