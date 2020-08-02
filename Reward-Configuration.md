@@ -4,13 +4,14 @@ Mastering the rewards might overwhelm you at first but once you understand the b
 We'll help you through this process by explaining each reward configuration and giving you a few examples.
 
 **Table of Contents**  
-[rewards.yml](#rewards.yml)  
-[configuration options](#configuration_options)
+[rewards.yml](#Rewards.yml)  
+[configuration options](#configuration_options)  
 [examples](#examples)
-
-## rewards.yml
-Rewards.yml is the file which will contain all your rewards. This file was added to the plugin since version 2.4.0. Earlier versions had to configure their rewards in the config.yml. If any rewards are still present in this file they will be automatically added to the rewards.yml file.
-#### Layout
+# Rewards.yml
+Rewards.yml is the file which will contain all your rewards. This file was added to the plugin since version 2.4.0. Earlier versions had to configure their rewards in the config.yml. If any rewards are still present in this file they will be automatically added to the rewards.yml file.  
+  
+**Keep in mind that reward ID's should always be unique.**
+### Layout
 ```YAML
 Rewards:
     reward1:
@@ -21,7 +22,7 @@ Rewards:
         ...
     ...
 ```
-## Configuration Options
+# Configuration Options
 The reward configuration options follow a simple routine.  
 * Most of the options are optional, if you remove any optional option from the reward or leave it blank, the **default value** will be used. Leaving a required option out or blank will give an error and the reward won't be loaded.
 * DisplayName, DisplayDescription, Notification and BroadcastNotification may use the Essentials color codes to mark up the text. These codes can be found at  https://wiki.ess3.net/mc/ and do not require Essentials to be installed on your server.
@@ -181,20 +182,19 @@ The commands which will be executed through the console upon claiming this rewar
   * `%player%`: The player name.
 * **Default Value**  
 *No commands*
-## Examples
-The following examples will hopefully give you a better understanding on how reward should be configured and what they will do.  
-**Keep in mind that reward ID's should always be unique.**
-### The most basic reward configuration
-####Layout
+# Examples
+The following examples will hopefully give you a better understanding on how reward should be configured and what they will do.
+## The most basic reward configuration
+### Layout
 ```YAML
 testrewardid:
     PlaytimeNeeded: 60
 ```
-####Description
-A pretty useless reward which will be given every 60 minutes.  
+### Description
+A pretty useless reward which will be given once after 60 minutes.  
 The reward does not have any commands linked to it and won't do anything upon claiming.
-### A basic reward configuration with commands
-####Layout
+## A basic reward configuration with commands
+### Layout
 ```YAML
 testrewardid2:
     PlaytimeNeeded: 30
@@ -203,11 +203,11 @@ testrewardid2:
         - "give %player% dirt 1"
         - "give %player% grass_block 1"
 ```
-####Description
+### Description
 A basic reward that will be given once after 30 minutes of playtime.  
 The reward will send a notification to the player upon claiming as well as 1 dirt block and a grass block.
-### A more advanced reward configuration
-####Layout
+## A more advanced reward configuration
+### Layout
 ```YAML
 testrewardid3:
     DisplayName: "&6Test &eReward 3"
@@ -232,7 +232,7 @@ testrewardid3:
         - "give %player% diamond 1"
         - "effect give %player% minecraft:absorption 20 5"
 ```
-####Description
+### Description
 A more advanced reward setup that will given after 10 minutes of playtime, then after 30 minutes, then after 60 minutes and repeat afterwards.  
 This reward will be displayed as an enderchest in the rewards GUI and have the name "&6Test &eReward 3". The description of this item will be "This will go on the first line.", "This will go on the second line.", "This will go on the third line.".  
 AFK time won't be counted towards this reward so players won't be able to AFK to get this reward.  
