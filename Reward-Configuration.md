@@ -5,7 +5,8 @@ We'll help you through this process by explaining each reward configuration and 
 
 **Table of Contents**  
 [rewards.yml](#rewards.yml)  
-[Configuration Options](#configuration_options)
+[configuration options](#configuration_options)
+[examples](#examples)
 
 ## rewards.yml
 Rewards.yml is the file which will contain all your rewards. This file was added to the plugin since version 2.4.0. Earlier versions had to configure their rewards in the config.yml. If any rewards are still present in this file they will be automatically added to the rewards.yml file.
@@ -129,7 +130,7 @@ UsePermission: true
 ```
 * **Description**  
 Should a permission based system be used for this reward?  
-Only the players with the permission `liteplaytimerewards.reward.<id>` will be able to claim this reward.
+Only the players with the permission `liteplaytimerewards.reward.<id>` will be able to claim this reward. This permission is **always** fully lowercase.
 * **Default Value**  
 false
 ***
@@ -180,3 +181,64 @@ The commands which will be executed through the console upon claiming this rewar
   * `%player%`: The player name.
 * **Default Value**  
 *No commands*
+## Examples
+The following examples will hopefully give you a better understanding on how reward should be configured and what they will do.  
+**Keep in mind that reward ID's should always be unique.**
+### The most basic reward configuration
+####Layout
+```YAML
+testrewardid:
+    PlaytimeNeeded: 60
+```
+####Description
+A pretty useless reward which will be given every 60 minutes.  
+The reward does not have any commands linked to it and won't do anything upon claiming.
+### A basic reward configuration with commands
+####Layout
+```YAML
+testrewardid2:
+    PlaytimeNeeded: 30
+    Notification: "You have received the Test Reward 2! Congratulations!"
+    Commands:
+        - "give %player% dirt 1"
+        - "give %player% grass_block 1"
+```
+####Description
+A basic reward that will be given once after 30 minutes of playtime.  
+The reward will send a notification to the player upon claiming as well as 1 dirt block and a grass block.
+### A more advanced reward configuration
+####Layout
+```YAML
+testrewardid3:
+    DisplayName: "&6Test &eReward 3"
+    DisplayItem: "ender_chest"
+    DisplayDescription:
+        - "This will go on the first line."
+        - "This will go on the second line."
+        - "This will go on the third line."
+    PlaytimeNeeded: 10,30,60
+    CountAfkTime: false
+    CountAllPlaytime: true
+    SlotsNeeded: 2
+    Loop: true
+    DisabledWorlds:
+        - "world_nether"
+        - "world_the_end"
+    UsePermission: true
+    NotificationType: "bossbar"
+    Notification: "You have received the Test Reward! Congratulations!"
+    BroadcastNotification: "%player% has been awarded with the test reward!"
+    Commands:
+        - "give %player% diamond 1"
+        - "effect give %player% minecraft:absorption 20 5"
+```
+####Description
+A more advanced reward setup that will given after 10 minutes of playtime, then after 30 minutes, then after 60 minutes and repeat afterwards.  
+This reward will be displayed as an enderchest in the rewards GUI and have the name "&6Test &eReward 3". The description of this item will be "This will go on the first line.", "This will go on the second line.", "This will go on the third line.".  
+AFK time won't be counted towards this reward so players won't be able to AFK to get this reward.  
+The reward will also be given for all playtime gained by this player upon next join.  
+The player will need 2 open slots to claim this reward, otherwise the reward will go in pending state.  
+Playtime received in the nether or the end won't count towards this reward.  
+Only players with the permission `liteplaytimerewards.reward.testrewardid3` will be able to work towards this reward and claim it.  
+The notification and broadcast notification will be displayed to the player through a bossbar.  
+The player will receive a diamond and get the absorption effect for 20 seconds upon claiming the reward.
