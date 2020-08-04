@@ -17,4 +17,7 @@ You can use the link below to join the server.
   
 https://discord.gg/8jnCVTU
   
-The community Discord Server is a great place to go if you have any unanswered questions, or want to chill out and chat with fellow server owners and LPR users.
+The community Discord Server is a great place to go if you have any unanswered questions, or want to chill out and chat with fellow server owners and LPR users.  
+  
+**3. 💬 Github Issues**  
+Last but not least if you think the plugin is missing a feature or something is not working for you, feel free to open an issue ticket [here](https://github.com/NathanCollaert/LitePlaytimeRewards/issues).
