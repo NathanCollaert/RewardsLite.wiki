@@ -1,7 +1,15 @@
-![](https://i.imgur.com/L6ubVID.png?1)  
-# Getting started
-* Home
-  * Support
-  * Initial Setup
-* Commands
-* Permissions
+# Contents
+### Getting started
+* [Home](https://github.com/NathanCollaert/LitePlaytimeRewards/wiki)
+  * [Support](https://github.com/NathanCollaert/LitePlaytimeRewards/wiki#support)
+  * [Initial Setup](https://github.com/NathanCollaert/LitePlaytimeRewards/wiki#initial-setup)
+* [Commands](https://github.com/NathanCollaert/LitePlaytimeRewards/wiki/Commands)
+  * [Overview](https://github.com/NathanCollaert/LitePlaytimeRewards/wiki/Commands#overview)
+    * [Time Commands](https://github.com/NathanCollaert/LitePlaytimeRewards/wiki/Commands#time-commands)
+    * [Reward Commands](https://github.com/NathanCollaert/LitePlaytimeRewards/wiki/Commands#reward-commands)
+    * [Admin Commands](https://github.com/NathanCollaert/LitePlaytimeRewards/wiki/Commands#admin-command)
+* [Permissions](https://github.com/NathanCollaert/LitePlaytimeRewards/wiki/Permissions)
+* [Reward Configuration](https://github.com/NathanCollaert/LitePlaytimeRewards/wiki/Reward-Configuration)
+  * [Rewards.yml](https://github.com/NathanCollaert/LitePlaytimeRewards/wiki/Reward-Configuration#rewardsyml)
+  * [Configuration Options](https://github.com/NathanCollaert/LitePlaytimeRewards/wiki/Reward-Configuration#configuration-options)
+  * [Examples](https://github.com/NathanCollaert/LitePlaytimeRewards/wiki/Reward-Configuration#examples)
