@@ -21,6 +21,7 @@ The community Discord Server is a great place to go if you have any unanswered q
   
 ### 3. 💬 Github Issues
 Last but not least if you think the plugin is missing a feature or something is not working for you, feel free to open an issue ticket [here](https://github.com/NathanCollaert/LitePlaytimeRewards/issues).
+***
 # Initial Setup
 1. Download the LitePlaytimeReward.x.x.x.jar file that corresponds to your platform. You can find the latest versions [here](https://www.spigotmc.org/resources/1-12-1-16-liteplaytimerewards-give-customizable-playtime-rewards-with-ease.71784/history).
 2. Navigate to your mods/plugins directory. This is usually either /plugins/ or /mods/. Then place the LitePlaytimeRewards jar in this directory.
