@@ -1,4 +1,4 @@
-LuckPerms has its own permissions for each command and various other features of the plugin. The permissions are listed under each command in the [Commands](https://github.com/NathanCollaert/LitePlaytimeRewards/wiki/Commands) section, however, it may be useful to see the permissions together in a list of their own. You will find the list below.
+LPR has its own permissions for each command and various other features of the plugin. The permissions are listed under each command in the [Commands](https://github.com/NathanCollaert/LitePlaytimeRewards/wiki/Commands) section, however, it may be useful to see the permissions together in a list of their own. You will find the list below.
 # Permissions
 | Permission Node  | Description |
 | ------------- | ------------- |
