@@ -15,7 +15,7 @@ An extensive list of helpful pages is availble to you right here. Most things ab
 We've setup a public Discord server for all plugins I make.  
 You can use the link below to join the server.  
   
-https://discord.gg/8jnCVTU
+https://discord.gg/VTryDmCHD2
   
 The community Discord Server is a great place to go if you have any unanswered questions, or want to chill out and chat with fellow server owners and LPR users.  
   
