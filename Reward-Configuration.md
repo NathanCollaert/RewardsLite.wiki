@@ -87,7 +87,7 @@ true
 ***
 ### **CountAllPlaytime** (optional)
 ```YAML
-CountAfkTime: false
+CountAllPlaytime: false
 ```
 * **Description**  
 Should this reward be given to the player for the playtime gained before this plugin was installed?  
