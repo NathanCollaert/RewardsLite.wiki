@@ -1,14 +1,15 @@
-LPR has its own permissions for each command and various other features of the plugin. The permissions are listed under each command in the [Commands](https://github.com/NathanCollaert/LitePlaytimeRewards/wiki/Commands) section, however, it may be useful to see the permissions together in a list of their own. You will find the list below.
+RL has its own permissions for each command and various other features of the plugin. The permissions are listed under each command in the [Commands](https://github.com/NathanCollaert/RewardsLite/wiki/Commands) section, however, it may be useful to see the permissions together in a list of their own. You will find the list below.
 # Permissions
 | Permission Node  | Description |
 | ------------- | ------------- |
-| liteplaytimerewards.afktime  | [`/afktime` command](https://github.com/NathanCollaert/LitePlaytimeRewards/wiki/Commands#afktime-player) |
-| liteplaytimerewards.afktime.other  | [`/afktime [player]` command](https://github.com/NathanCollaert/LitePlaytimeRewards/wiki/Commands#afktime-player) |
-| liteplaytimerewards.givereward  | [`/givereward` command](https://github.com/NathanCollaert/LitePlaytimeRewards/wiki/Commands#givereward) |
-| liteplaytimerewards.help  | [`/lpr help` command](https://github.com/NathanCollaert/LitePlaytimeRewards/wiki/Commands#lpr-help) |
-| liteplaytimerewards.reload  | [`/lpr reload` command](https://github.com/NathanCollaert/LitePlaytimeRewards/wiki/Commands#lpr-reload) |
-| liteplaytimerewards.reset  | [`/lpr reset <reward> <player>` command](https://github.com/NathanCollaert/LitePlaytimeRewards/wiki/Commands#lpr-reset-reward-player) |
-| liteplaytimerewards.playtime  | [`/playtime` command](https://github.com/NathanCollaert/LitePlaytimeRewards/wiki/Commands#playtime-player) |
-| liteplaytimerewards.playtime.other  | [`/playtime [player]` command](https://github.com/NathanCollaert/LitePlaytimeRewards/wiki/Commands#playtime-player) |
-| liteplaytimerewards.rewards  | [`/rewards` command](https://github.com/NathanCollaert/LitePlaytimeRewards/wiki/Commands#rewards) |
-| liteplaytimerewards.reward.\<rewardID\>  | The permission required to be eligible for this reward if the reward has `UsePermission` set to true |
+| rewardslite.convert | [`/rewardslite convert` command]() |
+| rewardslite.givereward | [`/rewardslite give <player> <rewardID> [amount]` command]() |
+| rewardslite.help | [`/rewardslite help` command]() |
+| rewardslite.playtime | [`/playtime` command]() |
+| rewardslite.playtime.other | [`/playtime <player>` command]() |
+| rewardslite.reload | [`/rewardslite reload` command]() |
+| rewardslite.reset | [`/rewardslite reset <player> <rewardID>` command]() |
+| rewardslite.reward.* | This permission will allow you to be eligible for all rewards |
+| rewardslite.reward.<rewardID> | This permission is needed if your reward is configured to use a permission based system. The exact permission required for any reward can be found in the generated.permission section of that reward file. |
+| rewardslite.rewards | [`/rewards` command]() |
+| rewardslite.rewards.other | [`/rewards <player>` command]() |
