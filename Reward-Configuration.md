@@ -1,3 +1,5 @@
+`This wiki page is out of date for v3.0.0 and up.`  
+  
 # Creating and mastering rewards
 Rewards are the most complex and important part of LitePlaytimeRewards.  
 Mastering the rewards might overwhelm you at first but once you understand the basic configurations it is very straight forward.  
