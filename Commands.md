@@ -1,7 +1,4 @@
-**Out of date for v3.0.0 and up.**
-
-
-
+`**Out of date for v3.0.0 and up.**`
 Command usage is printed to the console/chat whenever invalid arguments are provided.  
 **Simply typing** `/rewardslite` will list all commands a user has permission to use.
 # Overview
