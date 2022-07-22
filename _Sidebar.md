@@ -13,3 +13,4 @@
   * [Rewards.yml](https://github.com/NathanCollaert/LitePlaytimeRewards/wiki/Reward-Configuration#rewardsyml)
   * [Configuration Options](https://github.com/NathanCollaert/LitePlaytimeRewards/wiki/Reward-Configuration#configuration-options)
   * [Examples](https://github.com/NathanCollaert/LitePlaytimeRewards/wiki/Reward-Configuration#examples)
+* [PlaceholderAPI](https://github.com/NathanCollaert/RewardsLite/wiki/PlaceholderAPI)
