@@ -10,6 +10,6 @@ RL has its own permissions for each command and various other features of the pl
 | rewardslite.reload | [`/rewardslite reload` command]() |
 | rewardslite.reset | [`/rewardslite reset <player> <rewardID>` command]() |
 | rewardslite.reward.* | This permission will allow you to be eligible for all rewards |
-| rewardslite.reward.<rewardID> | This permission is needed if your reward is configured to use a permission based system. The exact permission required for any reward can be found in the generated.permission section of that reward file. |
+| rewardslite.reward.\<rewardID\> | This permission is needed if your reward is configured to use a permission based system. The exact permission required for any reward can be found in the generated.permission section of that reward file. |
 | rewardslite.rewards | [`/rewards` command]() |
 | rewardslite.rewards.other | [`/rewards <player>` command]() |
