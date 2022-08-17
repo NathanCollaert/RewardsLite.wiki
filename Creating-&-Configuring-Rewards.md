@@ -1,4 +1,3 @@
-# Creating and mastering rewards
 Rewards are the most complex and important part of RewardsLite.  
 Mastering the rewards might overwhelm you at first but once you understand the basic configurations it is very straight forward.  
 We'll help you through this process by explaining step by step how to create a new reward.
