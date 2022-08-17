@@ -9,7 +9,7 @@
     * [Reward Commands](https://github.com/NathanCollaert/LitePlaytimeRewards/wiki/Commands#reward-commands)
     * [Admin Commands](https://github.com/NathanCollaert/LitePlaytimeRewards/wiki/Commands#admin-command)
 * [Permissions](https://github.com/NathanCollaert/LitePlaytimeRewards/wiki/Permissions)
-* [Reward Configuration](https://github.com/NathanCollaert/LitePlaytimeRewards/wiki/Reward-Configuration)
+* [Creating & Configuring Rewards](https://github.com/NathanCollaert/LitePlaytimeRewards/wiki/Reward-Configuration)
   * [Rewards.yml](https://github.com/NathanCollaert/LitePlaytimeRewards/wiki/Reward-Configuration#rewardsyml)
   * [Configuration Options](https://github.com/NathanCollaert/LitePlaytimeRewards/wiki/Reward-Configuration#configuration-options)
   * [Examples](https://github.com/NathanCollaert/LitePlaytimeRewards/wiki/Reward-Configuration#examples)
