@@ -28,5 +28,5 @@ Last but not least if you think the plugin is missing a feature or something is 
 3. Fully stop & start your server, and allow the default config, messages, rewards folder and default reward file to be generated.
 4. Fully stop your server, and open the config file. It will be located at /plugins/RewardsLite/config.yml.
 5. Read through the config file, and change the options to suit your server.
-6. Open up the rewards folder and configure all rewards you'd like to have on your server. A full explanation on how to do this can be found [here](https://github.com/NathanCollaert/RewardsLite/wiki/Reward-Configuration).
+6. Open up the rewards folder and configure all rewards you'd like to have on your server. A full explanation on how to do this can be found [here](https://github.com/NathanCollaert/RewardsLite/wiki/Creating-&-Configuring-Rewards).
 6. Start your server again.
