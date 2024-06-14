@@ -1,65 +1,80 @@
-`This wiki page is out of date for v3.0.0 and up.`  
-  
-Command usage is printed to the console/chat whenever invalid arguments are provided.  
-**Simply typing** `/rewardslite` will list all commands a user has permission to use.
-# Overview
-## Arguments:
-* \<required\> - These parameters are required by the command and won't work without.
-* *[optional]* - As the name implies, these parameters are optional. If left out a default value will be used.
-## Time Commands
-#### `/afktime [player]`
-**Permission:** `liteplaytimerewards.afktime` | `liteplaytimerewards.afktime.other`  
-**Arguments:**
-* `[player]` - The player you want to know the AFK time of.
+# RewardsLite Commands
 
-Look up your current AFK time on the server, or that of another player.
-***
-#### `/playtime [player]`
-**Permission:** `liteplaytimerewards.playtime` | `liteplaytimerewards.playtime.other`  
-**Arguments:**
-* `[player]` - The player you want to know the playtime of.
+This page provides detailed information on the commands available in RewardsLite, as well as descriptions of the configuration variables.
 
-Look up your current playtime on the server, or that of another player.
-## Reward Commands
-#### `/givereward`
-**Permission:** `liteplaytimerewards.givereward` 
+## Commands
 
-Open up the give reward GUI for an easy way of giving rewards to players.  
-The GUI consists of all available rewards on your server. With easy to use controls you can select how you want the reward to be given to the player.  
-**Rewards given through this GUI will not reset the players time for that reward, nor will it look at permissions if one was setup.**
-***
-#### `/givereward <reward> <player> [amount] [broadcast]`
-**Permission:** `liteplaytimerewards.givereward`  
-**Arguments:**
-* `<reward>` - The ID of the reward you want to give to the player.
-* `<player>` - The player you want to give the reward to.
-* `[amount]` - The amount of times you want to give this reward to the player.
-* `[broadcast]` - Wether or not the reward should broadcast to the whole server that it was claimed (if a broadcast message is setup).
+### Player Commands
 
-Give a specific reward to a player.  
-**Rewards given through this command will not reset the players time for that reward, nor will it look at permissions if one was setup.**
-***
-#### `/rewards`
-**Permission:** `liteplaytimerewards.rewards`  
+#### /playtime
+- **Description:** Check your current playtime and AFK time.
+- **Aliases:** pt
+- **Permission:** `rewardslite.playtime`
+- **Usage:** `/playtime [player]`
+- **Variable:** `[player]`
+  - **Description:** Optional. Specifies the player whose playtime you want to check. If omitted, your own playtime will be shown.
 
-Open up the rewards GUI.  
-The rewards GUI will show the player all rewards they are eligible to claim. With info like name, description, amount redeemed, amount pending and time left till next claim this is a very useful GUI to give to players.
-## Admin Command
-#### `/lpr help`
-**Permission:** `liteplaytimerewards.help`  
-**Alias:** `/lpr`
+#### /rewards
+- **Description:** View your available rewards.
+- **Aliases:** rwds
+- **Permission:** `rewardslite.rewards`
+- **Usage:** `/rewards [player]`
+- **Variable:** `[player]`
+  - **Description:** Optional. Specifies the player whose rewards you want to view. If omitted, your own rewards will be shown.
 
-Show all available commands from the LPR plugin.
-***
-#### `/lpr reload`
-**Permission:** `liteplaytimerewards.reload`  
+#### /playtop
+- **Description:** View the top leaderboards for playtime.
+- **Permission:** `rewardslite.playtop`
+- **Usage:** `/playtop [includeAFKTime]`
+- **Variable:** `[includeAFKTime]`
+  - **Description:** Optional. If set to `true`, the leaderboard will include AFK time. Default is `false`.
 
-Reload the config, messages and rewards files from the plugin and use them in game.
-***
-#### `/lpr reset <reward> <player>`
-**Permission:** `liteplaytimerewards.reset`  
-**Arguments:**
-* `<reward>` - The ID of the reward you want to reset.
-* `<player>` - The player you want to reset the reward for.
+#### /afktop
+- **Description:** View the top leaderboards for AFK time.
+- **Permission:** `rewardslite.afktop`
+- **Usage:** `/afktop`
 
-Reset the reward time for that player to its configured state.
+### Admin Commands
+
+#### /rewardslite
+- **Description:** General RewardsLite commands.
+- **Aliases:** rl, reli
+- **Permission:** `rewardslite.help`
+- **Usage:** `/rewardslite (convert | give | help | reload | reset)`
+
+##### Subcommands:
+
+- **convert**
+  - **Description:** Converts plugin data from LitePlaytimeRewards to RewardsLite.
+  - **Permission:** `rewardslite.convert`
+  - **Usage:** `/rewardslite convert`
+
+- **give**
+  - **Description:** Gives rewards to a player.
+  - **Permission:** `rewardslite.givereward`
+  - **Usage:** `/rewardslite give <player> <reward>`
+  - **Variables:**
+    - `<player>`
+      - **Description:** Specifies the player to whom the reward will be given.
+    - `<reward>`
+      - **Description:** Specifies the reward to give.
+
+- **help**
+  - **Description:** Displays help information for RewardsLite commands.
+  - **Permission:** `rewardslite.help`
+  - **Usage:** `/rewardslite help`
+
+- **reload**
+  - **Description:** Reloads the plugin configuration.
+  - **Permission:** `rewardslite.reload`
+  - **Usage:** `/rewardslite reload`
+
+- **reset**
+  - **Description:** Resets the rewards data.
+  - **Permission:** `rewardslite.reset`
+  - **Usage:** `/rewardslite reset <player> <reward>`
+  - **Variables:**
+    - `<player>`
+      - **Description:** Specifies the player whose rewards data will be reset. If '*', resets data for all players.
+    - `<reward>`
+      - **Description:** Specifies the reward that will be reset. If '*', resets data for all rewards.
